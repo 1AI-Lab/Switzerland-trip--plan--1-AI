@@ -1,0 +1,1 @@
+# Switzerland-trip--plan--1-AI
